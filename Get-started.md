@@ -3,7 +3,7 @@
 ### Run the project with node
 
 1. Get the repository : `git clone git@github.com:Polytech-Codev/Back-NodeJs.git`
-2. Install dependance : `npm install`
+2. Install dependances : `npm install`
 3. Set the config file 
 ```js
 module.exports = {
