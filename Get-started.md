@@ -1,7 +1,3 @@
-# Get started
-
-***
-
 ## Installation 
 
 ### Run the project with node
